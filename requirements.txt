@@ -1,0 +1,5 @@
+# Pinned so the data-testid CSS selectors, nested st.chat_input, and
+# dataframe row-selection behaviour stay stable for the demo.
+streamlit==1.41.1
+pandas==2.2.3
+plotly==5.24.1
